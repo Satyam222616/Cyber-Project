@@ -1,0 +1,6 @@
+spiderfoot
+netlas
+streamlit
+requests
+pandas
+pytest
